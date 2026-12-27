@@ -4,7 +4,7 @@
 
 Keep your backpack stocked for raids. Choose food and potions, review missing ingredients by vendor and craft only what you need to reach your targets.
 
-[Download the addon](https://github.com/libsman/ArcadiaFoodFactory/releases/latest) · [English video guide (MP4, 96 seconds)](https://github.com/libsman/ArcadiaFoodFactory/releases/download/v1.0.0/ArcadiaFoodFactory-Guide-EN.mp4) · [CurseForge](https://www.curseforge.com/chronicles-of-arcadia/addons/arcadia-food-factory)
+[Download the addon](https://github.com/libsman/ArcadiaFoodFactory/releases/latest) · [Watch the English guide on Vimeo (1:36)](https://vimeo.com/1258172688) · [CurseForge](https://www.curseforge.com/chronicles-of-arcadia/addons/arcadia-food-factory)
 
 ## Installation
 
