@@ -1,0 +1,1440 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Ui xmlns="http://www.runewaker.com/">
+  <Button name="AFFLauncher" parent="UIParent" movable="true" enableMouse="true" frameStrata="HIGH" hidden="true">
+    <Size><AbsDimension x="30" y="30" /></Size>
+    <Anchors><Anchor point="TOPLEFT" relativeTo="MinimapFrame" relativePoint="TOPLEFT"><Offset><AbsDimension x="-33" y="107" /></Offset></Anchor></Anchors>
+    <Layers>
+      <Layer level="ARTWORK">
+        <Texture name="AFFMiniEdge" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="28" y="28" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+          <Color r="0.62" g="0.49" b="0.3" a="1" />
+        </Texture>
+        <Texture name="AFFMiniIcon" file="Interface/Icons/item_fis_025">
+          <Size><AbsDimension x="26" y="26" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="2" y="2" /></Offset></Anchor></Anchors>
+        </Texture>
+      </Layer>
+    </Layers>
+    <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+      <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+    </HighlightTexture>
+    <Scripts>
+      <OnEnter>ArcadiaFoodFactory.tip(this,"Launcher")</OnEnter>
+      <OnLeave>GameTooltip:Hide()</OnLeave>
+      <OnMouseDown>ArcadiaFoodFactory.drag("Launcher",true,key)</OnMouseDown>
+      <OnMouseUp>ArcadiaFoodFactory.drag("Launcher",false,key)</OnMouseUp>
+    </Scripts>
+  </Button>
+  <Frame name="AFFWindow" parent="UIParent" inherits="UICommonFrameTemplate" movable="true" hidden="true" enableMouse="true" frameStrata="DIALOG" toplevel="true">
+    <Size><AbsDimension x="930" y="584" /></Size>
+    <Anchors><Anchor point="CENTER"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+    <Layers>
+      <Layer level="BACKGROUND">
+        <Texture name="AFFDivider" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="894" y="1" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="72" /></Offset></Anchor></Anchors>
+          <Color r="0.27" g="0.23" b="0.17" a="1" />
+        </Texture>
+        <Texture name="AFFDividerBottom" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="894" y="1" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="513" /></Offset></Anchor></Anchors>
+          <Color r="0.27" g="0.23" b="0.17" a="1" />
+        </Texture>
+      </Layer>
+      <Layer level="ARTWORK">
+        <FontString name="AFFTitle" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+          <Size><AbsDimension x="520" y="23" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="20" y="4" /></Offset></Anchor></Anchors>
+        </FontString>
+        <FontString name="AFFVersion" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+          <Size><AbsDimension x="277" y="20" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="611" y="5" /></Offset></Anchor></Anchors>
+        </FontString>
+        <Texture name="AFFUnder1" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="122" y="3" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="24" y="70" /></Offset></Anchor></Anchors>
+          <Color r="0.93" g="0.7" b="0.27" a="1" />
+        </Texture>
+        <Texture name="AFFUnder2" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="122" y="3" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="162" y="70" /></Offset></Anchor></Anchors>
+          <Color r="0.93" g="0.7" b="0.27" a="1" />
+        </Texture>
+        <Texture name="AFFUnder3" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="122" y="3" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="300" y="70" /></Offset></Anchor></Anchors>
+          <Color r="0.93" g="0.7" b="0.27" a="1" />
+        </Texture>
+        <Texture name="AFFUnder4" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="122" y="3" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="438" y="70" /></Offset></Anchor></Anchors>
+          <Color r="0.93" g="0.7" b="0.27" a="1" />
+        </Texture>
+        <Texture name="AFFUnder5" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="122" y="3" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="576" y="70" /></Offset></Anchor></Anchors>
+          <Color r="0.93" g="0.7" b="0.27" a="1" />
+        </Texture>
+        <FontString name="AFFStatus" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+          <Size><AbsDimension x="487" y="47" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="22" y="519" /></Offset></Anchor></Anchors>
+        </FontString>
+        <Texture name="AFFTotalTrack" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="484" y="4" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="22" y="567" /></Offset></Anchor></Anchors>
+          <Color r="0.22" g="0.21" b="0.18" a="1" />
+        </Texture>
+        <Texture name="AFFTotalFill" file="Interface/Common/Block-Fill">
+          <Size><AbsDimension x="484" y="4" /></Size>
+          <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="22" y="567" /></Offset></Anchor></Anchors>
+          <Color r="0.25" g="0.78" b="0.62" a="1" />
+        </Texture>
+      </Layer>
+    </Layers>
+    <Frames>
+      <Frame name="AFFDrag" enableMouse="true">
+        <Size><AbsDimension x="874" y="27" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="6" y="2" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnMouseDown>ArcadiaFoodFactory.drag("Window",true,key)</OnMouseDown>
+          <OnMouseUp>ArcadiaFoodFactory.drag("Window",false,key)</OnMouseUp>
+        </Scripts>
+      </Frame>
+      <Button name="AFFTab1" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="134" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Tab1")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFTab2" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="134" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="156" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Tab2")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFTab3" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="134" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="294" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Tab3")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFTab4" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="134" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="432" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Tab4")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFTab5" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="134" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="570" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Tab5")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFProfile" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="192" y="30" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="720" y="37" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Profile")</OnClick>
+        </Scripts>
+      </Button>
+      <Frame name="AFFList">
+        <Size><AbsDimension x="431" y="421" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="82" /></Offset></Anchor></Anchors>
+        <Layers>
+          <Layer level="BACKGROUND">
+            <Texture name="AFFListBG" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="431" y="421" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+              <Color r="0.063" g="0.059" b="0.055" a="1" />
+            </Texture>
+            <Texture name="AFFListLine" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="431" y="1" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="37" /></Offset></Anchor></Anchors>
+              <Color r="0.27" g="0.23" b="0.17" a="1" />
+            </Texture>
+          </Layer>
+          <Layer level="ARTWORK">
+            <FontString name="AFFLeftTitle" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="246" y="29" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="12" y="4" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFListEmpty" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+              <Size><AbsDimension x="383" y="124" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="24" y="134" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFPage" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+              <Size><AbsDimension x="189" y="29" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="121" y="384" /></Offset></Anchor></Anchors>
+            </FontString>
+          </Layer>
+        </Layers>
+        <Frames>
+          <EditBox name="AFFSearch" inherits="UIPanelEditBoxTemplate" letters="50">
+            <Size><AbsDimension x="160" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="7" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnTextChanged>ArcadiaFoodFactory.search()</OnTextChanged>
+              <OnEnterPressed>this:ClearFocus() ArcadiaFoodFactory.enter("Search")</OnEnterPressed>
+              <OnEscapePressed>this:ClearFocus() ArcadiaFoodFactory.cancelEdit("Search")</OnEscapePressed>
+            </Scripts>
+          </EditBox>
+          <Button name="AFFFilter" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="175" y="27" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="249" y="5" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Filter")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFRow1" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="41" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade1" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent1" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow1Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow1Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle1" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub1" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue1" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack1" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill1" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar1" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex1" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(1,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row1")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick1" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="50" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick1")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow2" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="83" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade2" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent2" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow2Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow2Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle2" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub2" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue2" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack2" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill2" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar2" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex2" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(2,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row2")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick2" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="92" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick2")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow3" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="125" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade3" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent3" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow3Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow3Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle3" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub3" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue3" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack3" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill3" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar3" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex3" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(3,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row3")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick3" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="134" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick3")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow4" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="167" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade4" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent4" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow4Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow4Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle4" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub4" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue4" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack4" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill4" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar4" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex4" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(4,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row4")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick4" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="176" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick4")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow5" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="209" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade5" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent5" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow5Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow5Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle5" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub5" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue5" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack5" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill5" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar5" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex5" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(5,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row5")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick5" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="218" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick5")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow6" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="251" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade6" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent6" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow6Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow6Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle6" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub6" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue6" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack6" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill6" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar6" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex6" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(6,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row6")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick6" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="260" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick6")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow7" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="293" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade7" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent7" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow7Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow7Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle7" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub7" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue7" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack7" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill7" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar7" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex7" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(7,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row7")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick7" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="302" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick7")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFRow8" enableMouse="true">
+            <Size><AbsDimension x="423" y="41" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="335" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="BACKGROUND">
+                <Texture name="AFFShade8" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="423" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.103" g="0.096" b="0.088" a="1" />
+                </Texture>
+                <Texture name="AFFAccent8" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="3" y="41" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+                  <Color r="0.93" g="0.7" b="0.27" a="1" />
+                </Texture>
+              </Layer>
+              <Layer level="ARTWORK">
+                <Texture name="AFFRow8Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="33" y="33" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="36" y="4" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFRow8Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="31" y="31" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="37" y="5" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFRowTitle8" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="242" y="20" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="2" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowSub8" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="260" y="17" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="78" y="21" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFRowValue8" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="101" y="21" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="313" y="4" /></Offset></Anchor></Anchors>
+                </FontString>
+                <Texture name="AFFTrack8" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.215" g="0.201" b="0.18" a="1" />
+                </Texture>
+                <Texture name="AFFFill8" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="87" y="4" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="29" /></Offset></Anchor></Anchors>
+                  <Color r="0.25" g="0.78" b="0.62" a="1" />
+                </Texture>
+                <Texture name="AFFStar8" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="14" y="14" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="58" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+                <FontString name="AFFIndex8" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+                  <Size><AbsDimension x="34" y="39" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="1" y="1" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.selectRow(8,key)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Row8")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFTick8" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="11" y="344" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Tick8")</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+            </Scripts>
+          </CheckButton>
+          <Button name="AFFPrev" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="110" y="29" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="6" y="385" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Prev")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFNext" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="110" y="29" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="315" y="385" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Next")</OnClick>
+            </Scripts>
+          </Button>
+        </Frames>
+        <Scripts>
+          <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"list")</OnMouseWheel>
+        </Scripts>
+      </Frame>
+      <Frame name="AFFDetail">
+        <Size><AbsDimension x="451" y="421" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="461" y="82" /></Offset></Anchor></Anchors>
+        <Layers>
+          <Layer level="BACKGROUND">
+            <Texture name="AFFDetailBG" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="451" y="421" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+              <Color r="0.092" g="0.088" b="0.078" a="1" />
+            </Texture>
+            <Texture name="AFFHeroBG" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="451" y="76" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+              <Color r="0.132" g="0.122" b="0.098" a="1" />
+            </Texture>
+            <Texture name="AFFHeroLine" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="451" y="1" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="75" /></Offset></Anchor></Anchors>
+              <Color r="0.27" g="0.23" b="0.17" a="1" />
+            </Texture>
+            <Texture name="AFFDetailLine" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="423" y="1" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="153" /></Offset></Anchor></Anchors>
+              <Color r="0.27" g="0.23" b="0.17" a="1" />
+            </Texture>
+          </Layer>
+          <Layer level="ARTWORK">
+            <Texture name="AFFHeroEdge" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="54" y="54" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="13" y="11" /></Offset></Anchor></Anchors>
+              <Color r="0.62" g="0.49" b="0.3" a="1" />
+            </Texture>
+            <Texture name="AFFHeroIcon" file="Interface/Icons/item_fis_025">
+              <Size><AbsDimension x="52" y="52" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="12" /></Offset></Anchor></Anchors>
+            </Texture>
+            <FontString name="AFFHeroTitle" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="325" y="31" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="80" y="8" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFHeroSub" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="356" y="28" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="80" y="38" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFInfo" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="423" y="39" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="80" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFTargetLabel" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="128" y="26" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="120" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFSummary" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="423" y="33" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="118" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFPartTitle" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="301" y="25" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="157" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFPartCount" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+              <Size><AbsDimension x="133" y="25" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="303" y="157" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFHint" inherits="GameFontNormal" justifyH="CENTER" justifyV="MIDDLE">
+              <Size><AbsDimension x="411" y="152" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="20" y="193" /></Offset></Anchor></Anchors>
+            </FontString>
+          </Layer>
+        </Layers>
+        <Frames>
+          <Button name="AFFHeroTip" enableMouse="true">
+            <Size><AbsDimension x="52" y="52" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="12" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"HeroTip")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+            </Scripts>
+          </Button>
+          <Button name="AFFFavorite" enableMouse="true">
+            <Size><AbsDimension x="33" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="404" y="8" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFFavIcon" file="interface/cardframe/Stars/SmallEnabled.dds">
+                  <Size><AbsDimension x="26" y="25" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="2" y="1" /></Offset></Anchor></Anchors>
+                  <TexCoords left="0.03125" right="0.625" top="0.03125" bottom="0.59375" />
+                </Texture>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Favorite")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.click("Favorite")</OnClick>
+            </Scripts>
+          </Button>
+          <EditBox name="AFFTarget" inherits="UIPanelEditBoxTemplate" letters="4">
+            <Size><AbsDimension x="67" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="142" y="120" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnTextChanged>ArcadiaFoodFactory.input("Target")</OnTextChanged>
+              <OnEnterPressed>this:ClearFocus() ArcadiaFoodFactory.enter("Target")</OnEnterPressed>
+              <OnEscapePressed>this:ClearFocus() ArcadiaFoodFactory.cancelEdit("Target")</OnEscapePressed>
+            </Scripts>
+          </EditBox>
+          <Button name="AFFApply" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="104" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="216" y="118" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Apply")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFReset" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="113" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="326" y="118" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Reset")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart1" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="184" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart1Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart1Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart1Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart1Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part1")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(1)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart2" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="215" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart2Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart2Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart2Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart2Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part2")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(2)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart3" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="246" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart3Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart3Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart3Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart3Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part3")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(3)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart4" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="277" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart4Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart4Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart4Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart4Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part4")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(4)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart5" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="308" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart5Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart5Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart5Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart5Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part5")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(5)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFPart6" enableMouse="true">
+            <Size><AbsDimension x="431" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="10" y="339" /></Offset></Anchor></Anchors>
+            <Layers>
+              <Layer level="ARTWORK">
+                <Texture name="AFFPart6Edge" file="Interface/Common/Block-Fill">
+                  <Size><AbsDimension x="26" y="26" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="2" /></Offset></Anchor></Anchors>
+                  <Color r="0.62" g="0.49" b="0.3" a="1" />
+                </Texture>
+                <Texture name="AFFPart6Icon" file="Interface/Icons/item_fis_025">
+                  <Size><AbsDimension x="24" y="24" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="5" y="3" /></Offset></Anchor></Anchors>
+                </Texture>
+                <FontString name="AFFPart6Name" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="261" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="39" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+                <FontString name="AFFPart6Qty" inherits="GameFontNormal" justifyH="RIGHT" justifyV="MIDDLE">
+                  <Size><AbsDimension x="137" y="30" /></Size>
+                  <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="288" y="0" /></Offset></Anchor></Anchors>
+                </FontString>
+              </Layer>
+            </Layers>
+            <HighlightTexture file="Interface/Buttons/PanelButton-highlight" alphaMode="ADD">
+              <TexCoords left="0" right="0.671875" top="0" bottom="0.6875" />
+            </HighlightTexture>
+            <Scripts>
+              <OnEnter>ArcadiaFoodFactory.tip(this,"Part6")</OnEnter>
+              <OnLeave>GameTooltip:Hide()</OnLeave>
+              <OnClick>ArcadiaFoodFactory.part(6)</OnClick>
+              <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+            </Scripts>
+          </Button>
+          <Button name="AFFOption1" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="209" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="12" y="381" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Option1")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFOption2" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="209" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="228" y="381" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Option2")</OnClick>
+            </Scripts>
+          </Button>
+        </Frames>
+        <Scripts>
+          <OnMouseWheel>ArcadiaFoodFactory.wheel(delta,"part")</OnMouseWheel>
+        </Scripts>
+      </Frame>
+      <Frame name="AFFPrefs" hidden="true">
+        <Size><AbsDimension x="451" y="421" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="461" y="82" /></Offset></Anchor></Anchors>
+        <Layers>
+          <Layer level="BACKGROUND">
+            <Texture name="AFFPrefsBG" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="451" y="421" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+              <Color r="0.095" g="0.087" b="0.074" a="1" />
+            </Texture>
+            <Texture name="AFFPrefLine" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="414" y="1" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="141" /></Offset></Anchor></Anchors>
+              <Color r="0.27" g="0.23" b="0.17" a="1" />
+            </Texture>
+            <Texture name="AFFPrefLine2" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="414" y="1" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="240" /></Offset></Anchor></Anchors>
+              <Color r="0.27" g="0.23" b="0.17" a="1" />
+            </Texture>
+          </Layer>
+          <Layer level="ARTWORK">
+            <FontString name="AFFPrefName" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="415" y="28" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="12" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFPrefDesc" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="415" y="44" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="42" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFDefaultLabel" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="215" y="26" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="96" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFAutoLabel" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="381" y="34" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="48" y="151" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFMiniLabel" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="381" y="34" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="48" y="191" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFCloneLabel" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="415" y="31" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="249" /></Offset></Anchor></Anchors>
+            </FontString>
+            <FontString name="AFFCloneHint" inherits="GameFontNormal" justifyH="LEFT" justifyV="MIDDLE">
+              <Size><AbsDimension x="415" y="51" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="319" /></Offset></Anchor></Anchors>
+            </FontString>
+          </Layer>
+        </Layers>
+        <Frames>
+          <EditBox name="AFFGlobal" inherits="UIPanelEditBoxTemplate" letters="4">
+            <Size><AbsDimension x="74" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="230" y="96" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnTextChanged>ArcadiaFoodFactory.input("Global")</OnTextChanged>
+              <OnEnterPressed>this:ClearFocus() ArcadiaFoodFactory.enter("Global")</OnEnterPressed>
+              <OnEscapePressed>this:ClearFocus() ArcadiaFoodFactory.cancelEdit("Global")</OnEscapePressed>
+            </Scripts>
+          </EditBox>
+          <Button name="AFFSaveGlobal" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="124" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="311" y="94" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("SaveGlobal")</OnClick>
+            </Scripts>
+          </Button>
+          <CheckButton name="AFFAuto" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="154" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Auto")</OnClick>
+            </Scripts>
+          </CheckButton>
+          <CheckButton name="AFFMini" inherits="UIPanelCheckButtonTemplate">
+            <Size><AbsDimension x="24" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="14" y="194" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Mini")</OnClick>
+            </Scripts>
+          </CheckButton>
+          <EditBox name="AFFCustom" inherits="UIPanelEditBoxTemplate" letters="22">
+            <Size><AbsDimension x="242" y="24" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="285" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnTextChanged>ArcadiaFoodFactory.input("Custom")</OnTextChanged>
+              <OnEnterPressed>this:ClearFocus() ArcadiaFoodFactory.enter("Custom")</OnEnterPressed>
+              <OnEscapePressed>this:ClearFocus() ArcadiaFoodFactory.cancelEdit("Custom")</OnEscapePressed>
+            </Scripts>
+          </EditBox>
+          <Button name="AFFCreate" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="167" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="268" y="283" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Create")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFRemove" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="197" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="18" y="378" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Remove")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFHome" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="208" y="30" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="227" y="378" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Home")</OnClick>
+            </Scripts>
+          </Button>
+        </Frames>
+      </Frame>
+      <Button name="AFFSecondary" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="181" y="34" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="524" y="530" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Secondary")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFPrimary" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="195" y="34" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="713" y="530" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Primary")</OnClick>
+        </Scripts>
+      </Button>
+      <Button name="AFFStop" inherits="UIPanelButtonTemplate">
+        <Size><AbsDimension x="195" y="34" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="713" y="530" /></Offset></Anchor></Anchors>
+        <Scripts>
+          <OnClick>ArcadiaFoodFactory.click("Stop")</OnClick>
+        </Scripts>
+      </Button>
+      <Frame name="AFFMenu" hidden="true" enableMouse="true" frameLevel="16">
+        <Size><AbsDimension x="194" y="419" /></Size>
+        <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="258" y="83" /></Offset></Anchor></Anchors>
+        <Layers>
+          <Layer level="BACKGROUND">
+            <Texture name="AFFMenuBG" file="Interface/Common/Block-Fill">
+              <Size><AbsDimension x="194" y="419" /></Size>
+              <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+              <Color r="0.085" g="0.076" b="0.065" a="1" />
+            </Texture>
+          </Layer>
+          <Layer level="ARTWORK" />
+        </Layers>
+        <Frames>
+          <Button name="AFFPick1" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="5" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick1")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick2" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="34" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick2")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick3" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="63" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick3")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick4" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="92" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick4")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick5" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="121" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick5")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick6" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="150" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick6")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick7" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="179" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick7")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick8" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="208" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick8")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick9" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="237" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick9")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick10" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="266" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick10")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick11" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="295" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick11")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick12" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="324" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick12")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick13" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="353" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick13")</OnClick>
+            </Scripts>
+          </Button>
+          <Button name="AFFPick14" inherits="UIPanelButtonTemplate">
+            <Size><AbsDimension x="186" y="28" /></Size>
+            <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="4" y="382" /></Offset></Anchor></Anchors>
+            <Scripts>
+              <OnClick>ArcadiaFoodFactory.click("Pick14")</OnClick>
+            </Scripts>
+          </Button>
+        </Frames>
+      </Frame>
+    </Frames>
+    <Scripts>
+      <OnShow>ArcadiaFoodFactory.shown()</OnShow>
+      <OnHide>ArcadiaFoodFactory.hidden()</OnHide>
+    </Scripts>
+  </Frame>
+  <Frame name="AFFDriver" parent="UIParent">
+    <Size><AbsDimension x="1" y="1" /></Size>
+    <Anchors><Anchor point="TOPLEFT"><Offset><AbsDimension x="0" y="0" /></Offset></Anchor></Anchors>
+    <Scripts>
+      <OnLoad>ArcadiaFoodFactory.register(this)</OnLoad>
+      <OnEvent>ArcadiaFoodFactory.event(event,arg1)</OnEvent>
+      <OnUpdate>ArcadiaFoodFactory.step()</OnUpdate>
+    </Scripts>
+  </Frame>
+</Ui>
